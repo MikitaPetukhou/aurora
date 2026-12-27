@@ -1,0 +1,140 @@
+isDark = 1
+tinted = 1
+name = Aurora Night
+parent = nightAccent
+copyright = MikitaPetukhou
+
+// Surfaces and navigation
+background = #080F16
+listBackground = #050E14
+chatBackground = #050A0F
+wallpaper = #050A0F
+grayUI = #090F15
+grayBackground = #142431
+grayForeground = #203747
+grayHighlight = #142431
+border = #162634
+blackTransparent = #050A0F:0.72
+grayTransparent = #142431:0.65
+vibrant = #8FBBD4:0.12
+
+// Telegram derives the selected row's text color from accent.
+basicAccent = #689ABD
+accent = #689ABD
+accentSelect = #29465C
+accentIcon = #A4CFE6
+grayIcon = #8CAABE
+focusAnimationColor = #8FBBD4
+premium = #8FBBD4
+text = #C5D8E5
+grayText = #7B97A9
+listGrayText = #89A5B7
+darkGrayText = #B0CDDE
+link = #A4DFED
+redUI = #D47777
+greenUI = #82B5A5
+badge = #8FBBD4
+badgeMuted = #7B97A9
+indicatorColor = #D3E7F2
+selectText = #31546B
+selectMessage = #142431
+
+// Messages
+bubbleBackground_incoming = #11202C
+bubbleBackground_outgoing = #294456
+bubbleBorder_incoming = #1C3040
+bubbleBorder_outgoing = #30556C
+bubbleBackgroundHighlight_incoming = #223D50
+bubbleBackgroundHighlight_outgoing = #31566E
+textBubble_incoming = #C5D8E5
+textBubble_outgoing = #D3E7F2
+grayTextBubble_incoming = #89A5B7
+grayTextBubble_outgoing = #A8C6D8
+grayIconBubble_incoming = #89A5B7
+grayIconBubble_outgoing = #A8C6D8
+accentIconBubble_incoming = #A4CFE6
+accentIconBubble_outgoing = #A4DFED
+linkBubble_incoming = #A4DFED
+linkBubble_outgoing = #B4E9F4
+redBubble_incoming = #DE8989
+redBubble_outgoing = #F1ABAB
+greenBubble_incoming = #82B5A5
+greenBubble_outgoing = #A5D7C6
+selectTextBubble_incoming = #33566C
+selectTextBubble_outgoing = #3B6179
+selectMessageBubble = #29465C
+chatDateActive = #142431
+chatDateText = #B0CDDE
+
+// Quotes, links and code
+chatReplyTitle = #A4CFE6
+chatReplyTextEnabled = #C5D8E5
+chatReplyTextDisabled = #89A5B7
+chatReplyTitleBubble_incoming = #A4CFE6
+chatReplyTitleBubble_outgoing = #B4E9F4
+chatReplyTextEnabledBubble_incoming = #C5D8E5
+chatReplyTextEnabledBubble_outgoing = #D3E7F2
+chatReplyTextDisabledBubble_incoming = #89A5B7
+chatReplyTextDisabledBubble_outgoing = #A8C6D8
+webPreviewActivity = #8FBBD4
+webPreviewActivityBubble_incoming = #8FBBD4
+webPreviewActivityBubble_outgoing = #A4DFED
+monospacedPre = #B0CDDE
+monospacedCode = #A4DFED
+monospacedPreBubble_incoming = #B0CDDE
+monospacedPreBubble_outgoing = #D3E7F2
+monospacedCodeBubble_incoming = #A4DFED
+monospacedCodeBubble_outgoing = #B4E9F4
+
+// Attachments and audio
+fileActivityBackground = #8FBBD4
+fileActivityForeground = #080F16
+fileActivityBackgroundBubble_incoming = #8FBBD4
+fileActivityBackgroundBubble_outgoing = #A4CFE6
+fileActivityForegroundBubble_incoming = #080F16
+fileActivityForegroundBubble_outgoing = #142431
+waveformBackground = #38556A
+waveformForeground = #8FBBD4
+waveformBackgroundBubble_incoming = #435F72
+waveformBackgroundBubble_outgoing = #597C92
+waveformForegroundBubble_incoming = #A4CFE6
+waveformForegroundBubble_outgoing = #B4E9F4
+
+// Group names and placeholder avatars
+groupPeerNameRed = #E9A3A3
+groupPeerNameOrange = #E3BD92
+groupPeerNameViolet = #BCBCE0
+groupPeerNameGreen = #9CD2BC
+groupPeerNameCyan = #91D4DA
+groupPeerNameLightBlue = #A4CFE6
+groupPeerNameBlue = #9FBDEE
+peerAvatarRedTop = #995F68
+peerAvatarRedBottom = #573949
+peerAvatarOrangeTop = #966D52
+peerAvatarOrangeBottom = #534338
+peerAvatarVioletTop = #706D91
+peerAvatarVioletBottom = #3D415F
+peerAvatarGreenTop = #487B70
+peerAvatarGreenBottom = #234B48
+peerAvatarCyanTop = #407D89
+peerAvatarCyanBottom = #1B4354
+peerAvatarBlueTop = #537EA1
+peerAvatarBlueBottom = #29465C
+peerAvatarPinkTop = #916780
+peerAvatarPinkBottom = #533A50
+
+// Swipe actions
+revealAction_neutral1_background = #29465C
+revealAction_neutral1_foreground = #D3E7F2
+revealAction_neutral2_background = #324E60
+revealAction_neutral2_foreground = #D3E7F2
+revealAction_destructive_background = #873F4A
+revealAction_destructive_foreground = #E0F2FC
+revealAction_constructive_background = #28594F
+revealAction_constructive_foreground = #E0F2FC
+revealAction_accent_background = #305A75
+revealAction_accent_foreground = #E0F2FC
+revealAction_warning_background = #735238
+revealAction_warning_foreground = #E0F2FC
+revealAction_inactive_background = #1C3040
+revealAction_inactive_foreground = #C5D8E5
