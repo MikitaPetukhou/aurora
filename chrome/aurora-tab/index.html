@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="32x32" href="fuji32.png">
+<title>Новая вкладка</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="tab.js"></script>
+</head>
+<body>
+<main>
+<section>
+<time id="clock"></time>
+<div id="date"></div>
+<form id="search" role="search" action="https://www.google.com/search" method="get" autocomplete="off">
+<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+<input type="search" name="q" placeholder="Поиск в Google" aria-label="Поиск в Google" required pattern=".*\S.*">
+<button aria-label="Найти"><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+</form>
+<nav aria-label="Быстрые ссылки"></nav>
+</section>
+</main>
+<footer><span lang="ja">平常心</span><p>Сохраняй спокойствие независимо от обстоятельств.</p></footer>
+<button id="edit" title="Настроить ссылки" aria-label="Настроить ссылки"><svg viewBox="0 0 24 24"><path d="M3 7h3m4 0h11M3 17h11m4 0h3"/><circle cx="8" cy="7" r="2.3"/><circle cx="16" cy="17" r="2.3"/></svg></button>
+<dialog aria-labelledby="heading">
+<form id="settings">
+<h2 id="heading">Настройки</h2>
+<label class="pref"><span id="languageLabel">Язык</span><select id="lang"><option value="ru">Русский</option><option value="en">English</option></select></label>
+<label class="pref"><span id="phraseLabel">Фраза</span><select id="mode"><option id="daily" value="daily">Менять каждый день</option><option id="fixed" value="fixed">Всегда 平常心</option></select></label>
+<h3 id="shortcuts">Быстрые ссылки</h3>
+<p id="hint">Оставь строку пустой, чтобы скрыть ссылку.</p>
+<div id="rows"></div>
+<p id="error" role="alert"></p>
+<div class="actions"><button type="button" id="reset">Сбросить</button><button type="button" id="cancel">Отмена</button><button id="save">Сохранить</button></div>
+</form>
+</dialog>
+</body></html>

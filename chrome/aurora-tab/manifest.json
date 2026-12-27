@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Aurora Tab",
+  "description": "A quiet new tab with local time, Google search and editable shortcuts for Aurora Night.",
+  "version": "1.1.0",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "icons": {
+    "16": "fuji16.png",
+    "32": "fuji32.png",
+    "48": "fuji48.png",
+    "128": "fuji128.png"
+  }
+}
