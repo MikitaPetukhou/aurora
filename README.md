@@ -17,10 +17,20 @@ The portrait comes in three ASCII densities. The preview shows Medium. Each PNG 
 
 ![Aurora Night Glass theme and Aurora Tab showing the clock, search bar, and shortcuts over the frosted Sakura background](assets/screenshots/aurora-chrome-theme.png)
 
-The theme and extension share the same Aurora Sakura background. Use either on its own or install both for a matching browser and new tab page.
+Use the theme and extension together or install either one on its own.
 
-- **[Aurora Night Glass](chrome/themes/aurora-night-glass/)** gives the window frame, tabs, and toolbar a frosted blue finish. Static textures create the glass effect.
-- **[Aurora Tab](chrome/aurora-tab/)** replaces the new tab page with a 24-hour clock, Google search, five editable shortcuts, and a daily Japanese phrase. Open settings in the bottom-right corner to switch between English and Russian or pin 平常心 (Heijōshin).
+### [Aurora Night Glass](chrome/themes/aurora-night-glass/) · Chrome theme
+
+The theme pairs midnight blue tabs and ice-blue icons with a softly blurred Aurora Sakura portrait on the new tab page. Fine, static textures give the window frame and toolbar a frosted glass finish.
+
+### [Aurora Tab](chrome/aurora-tab/) · New tab extension
+
+A 24-hour clock and the local date sit above Google Search and up to five custom shortcuts. Each day brings a Japanese phrase with an English or Russian translation.
+
+Open settings in the bottom-right corner to edit or hide shortcuts, switch languages, or pin Aurora’s motto in place of the daily phrase.
+
+> 平常心 · Heijōshin<br>
+> Stay calm, whatever the circumstances.
 
 ### Installation
 
