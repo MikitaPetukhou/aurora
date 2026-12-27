@@ -1,6 +1,12 @@
 # aurora
 A minimalist collection of dark, glass-inspired themes and developer tools, inspired by Japanese aesthetics and the northern lights.
 
+## Supported platforms and components
+
+- [Desktop wallpapers](#aurora-sakura-wallpapers) — Aurora Sakura in three ASCII densities
+- [Google Chrome](#google-chrome) — Aurora Night Glass theme and Aurora Tab extension
+- [Telegram for macOS](#telegram-for-macos) — Aurora Night theme with optional Sakura Glass wallpaper
+
 ## Aurora Sakura wallpapers
 
 ![Aurora Sakura in Medium density, a blue ASCII portrait beside a cherry blossom branch](assets/wallpapers/aurora-sakura-446.png)
@@ -42,3 +48,13 @@ Open settings in the bottom-right corner to edit or hide shortcuts, switch langu
 4. To install both, repeat step 3 with the other folder. Open a new tab to see the result.
 
 Aurora Tab stores shortcuts and preferences locally. Loading it from a different folder can change its extension ID, so make a note of your settings before moving it. Search queries go to Google when you submit the form.
+
+## Telegram for macOS
+
+![Aurora Night Glass mockup with a sample conversation over the softly blurred Sakura portrait](telegram/assets/preview.png)
+
+### [Aurora Night](telegram/) · Telegram theme
+
+Aurora Night pairs a midnight background with muted blue message bubbles and ice-blue icons. Keep the solid background or add the [Sakura Glass wallpaper](telegram/assets/aurora-sakura-glass.png) for the look shown above. Both use the same [color palette](telegram/themes/aurora-night/aurora-night.palette).
+
+Tested in the native Telegram for macOS app, version 13.3.0. [Installation and customization guide](telegram/README.md)
