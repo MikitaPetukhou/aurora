@@ -1,0 +1,105 @@
+{
+  "manifest_version": 3,
+  "name": "Aurora Night — Glass",
+  "version": "2.1.0",
+  "description": "Frosted blue glass, soft ASCII textures and ice-blue icons. Static artwork for the frame, toolbar and new tab.",
+  "theme": {
+    "colors": {
+      "frame": [
+        5,
+        10,
+        15
+      ],
+      "frame_inactive": [
+        9,
+        15,
+        21
+      ],
+      "background_tab": [
+        8,
+        15,
+        22
+      ],
+      "background_tab_inactive": [
+        9,
+        15,
+        21
+      ],
+      "tab_background_text": [
+        176,
+        205,
+        222
+      ],
+      "tab_background_text_inactive": [
+        123,
+        151,
+        169
+      ],
+      "toolbar": [
+        20,
+        36,
+        49
+      ],
+      "tab_text": [
+        224,
+        242,
+        252
+      ],
+      "toolbar_text": [
+        197,
+        216,
+        229
+      ],
+      "toolbar_button_icon": [
+        164,
+        207,
+        230
+      ],
+      "bookmark_text": [
+        211,
+        231,
+        242
+      ],
+      "omnibox_background": [
+        8,
+        15,
+        22
+      ],
+      "omnibox_text": [
+        197,
+        216,
+        229
+      ],
+      "ntp_background": [
+        5,
+        14,
+        20
+      ],
+      "ntp_header": [
+        143,
+        187,
+        212
+      ],
+      "ntp_link": [
+        143,
+        187,
+        212
+      ],
+      "ntp_text": [
+        197,
+        216,
+        229
+      ]
+    },
+    "properties": {
+      "ntp_logo_alternate": 1,
+      "ntp_background_alignment": "center center",
+      "ntp_background_repeat": "no-repeat"
+    },
+    "images": {
+      "theme_frame": "images/frame.png",
+      "theme_toolbar": "images/toolbar.png",
+      "theme_ntp_background": "images/aurora.png"
+    }
+  }
+}
