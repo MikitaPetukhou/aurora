@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Local project plan
+/docs/plan.md
+
+# Chrome theme cache
+Cached Theme.pak
