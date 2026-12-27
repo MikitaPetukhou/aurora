@@ -3,7 +3,9 @@ A minimalist collection of dark, glass-inspired themes and developer tools, insp
 
 ## Aurora Sakura wallpapers
 
-The same portrait in three ASCII densities. Each PNG is 4910 × 3062 pixels.
+![Aurora Sakura in Medium density, a blue ASCII portrait beside a cherry blossom branch](assets/wallpapers/aurora-sakura-446.png)
+
+The portrait comes in three ASCII densities. The preview shows Medium. Each PNG is 4910 × 3062 pixels.
 
 | Wallpaper | Character grid | Look |
 | --- | --- | --- |
