@@ -47,6 +47,12 @@ The portrait comes in three ASCII densities. The preview shows Medium. Each PNG 
 | [Medium](assets/wallpapers/aurora-sakura-446.png) | 446 × 161 | Distinct characters balance the ASCII texture with facial detail. |
 | [Coarse](assets/wallpapers/aurora-sakura-327.png) | 327 × 117 | Large characters give the portrait a bold terminal look. |
 
+## macOS appearance
+
+[![Ten Aurora Night folder icons](macos/preview.png)](macos/)
+
+[Install or restore Aurora Night](macos/) for the current macOS account. The preset combines Dark Mode, a blue accent, Aurora text selection, 13 Color Picker swatches and ten optional Finder icons.
+
 ## Google Chrome
 
 Use the theme and extension together or install either one on its own.
