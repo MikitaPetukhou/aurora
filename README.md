@@ -1,15 +1,31 @@
 # aurora
-A minimalist collection of dark, glass-inspired themes and developer tools, inspired by Japanese aesthetics and the northern lights.
 
-## Supported platforms and components
+Dark themes, wallpapers and developer tools for macOS. Inspired by Japanese minimalism, frosted glass and the northern lights.
 
-- [Desktop wallpapers](#aurora-sakura-wallpapers) — Aurora Sakura in three ASCII densities
-- [Google Chrome](#google-chrome) — Aurora Night Glass theme and Aurora Tab extension
-- [Telegram for macOS](#telegram-for-macos) — Aurora Night theme with optional Sakura Glass wallpaper
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/wallpapers/aurora-sakura-446.png"><img src="assets/wallpapers/aurora-sakura-446.png" alt="Aurora Sakura in Medium density, a blue ASCII portrait beside a cherry blossom branch" width="100%"></a><br>
+      <a href="#aurora-sakura-wallpapers">Aurora Sakura · Wallpapers</a>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/screenshots/aurora-chrome-theme.png"><img src="assets/screenshots/aurora-chrome-theme.png" alt="Aurora Night Glass theme and Aurora Tab showing the clock, search bar, and shortcuts over the frosted Sakura background" width="100%"></a><br>
+      <a href="#google-chrome">Night Glass &amp; Aurora Tab · Chrome</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="telegram/assets/preview.png"><img src="telegram/assets/preview.png" alt="Aurora Night Glass mockup with a sample conversation over the softly blurred Sakura portrait" width="100%"></a><br>
+      <a href="#telegram-for-macos">Aurora Night · Telegram for macOS</a>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/screenshots/aurora-codex-theme.png"><img src="assets/screenshots/aurora-codex-theme.png" alt="Aurora Night with a haiku about the northern lights beside Python code in the editor" width="100%"></a><br>
+      <a href="#codex-for-macos">Aurora Night · Codex for macOS</a>
+    </td>
+  </tr>
+</table>
 
 ## Aurora Sakura wallpapers
-
-![Aurora Sakura in Medium density, a blue ASCII portrait beside a cherry blossom branch](assets/wallpapers/aurora-sakura-446.png)
 
 The portrait comes in three ASCII densities. The preview shows Medium. Each PNG is 4910 × 3062 pixels.
 
@@ -20,8 +36,6 @@ The portrait comes in three ASCII densities. The preview shows Medium. Each PNG 
 | [Coarse](assets/wallpapers/aurora-sakura-327.png) | 327 × 117 | Large characters give the portrait a bold terminal look. |
 
 ## Google Chrome
-
-![Aurora Night Glass theme and Aurora Tab showing the clock, search bar, and shortcuts over the frosted Sakura background](assets/screenshots/aurora-chrome-theme.png)
 
 Use the theme and extension together or install either one on its own.
 
@@ -51,10 +65,18 @@ Aurora Tab stores shortcuts and preferences locally. Loading it from a different
 
 ## Telegram for macOS
 
-![Aurora Night Glass mockup with a sample conversation over the softly blurred Sakura portrait](telegram/assets/preview.png)
-
 ### [Aurora Night](telegram/) · Telegram theme
 
 Aurora Night pairs a midnight background with muted blue message bubbles and ice-blue icons. Keep the solid background or add the [Sakura Glass wallpaper](telegram/assets/aurora-sakura-glass.png) for the look shown above. Both use the same [color palette](telegram/themes/aurora-night/aurora-night.palette).
 
 Tested in the native Telegram for macOS app, version 13.3.0. [Installation and customization guide](telegram/README.md)
+
+## Codex for macOS
+
+### [Aurora Night](codex/) · Codex desktop theme
+
+Aurora Night pairs a blue-gray background with frosted text, ice-blue accents and muted green and red diff markers.
+
+In **Settings → Appearance → Dark theme**, use **Copy theme** to save your current theme somewhere safe. Copy the full line from [aurora-night.txt](codex/themes/aurora-night.txt), choose **Import**, paste the line and click **Import theme**.
+
+[Typography, customization and restore instructions](codex/README.md)
