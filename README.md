@@ -25,6 +25,12 @@ Dark themes, wallpapers and developer tools for macOS. Inspired by Japanese mini
   </tr>
 </table>
 
+## Aurora Night palette
+
+[![Aurora Night palette with 13 named colors and hex values](palette/preview.svg)](palette/)
+
+[Color guide](palette/) · [JSON](palette/aurora-night.json)
+
 ## Aurora Sakura wallpapers
 
 The portrait comes in three ASCII densities. The preview shows Medium. Each PNG is 4910 × 3062 pixels.

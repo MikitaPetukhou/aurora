@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+  <title id="title">Aurora Night</title>
+  <desc id="desc">Five dark surfaces, five cool blues for text and accents, and three colors for additions, deletions and special highlights.</desc>
+  <rect width="1000" height="360" rx="20" fill="#080F16"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600">
+    <g transform="translate(26 24)" fill="#E0F2FC">
+      <rect width="180" height="96" rx="10" fill="#050A0F" stroke="#203747"/>
+      <text x="20" y="40">Abyss</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">#050A0F</text>
+    </g>
+    <g transform="translate(218 24)" fill="#E0F2FC">
+      <rect width="180" height="96" rx="10" fill="#080F16" stroke="#203747"/>
+      <text x="20" y="40">Night</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">#080F16</text>
+    </g>
+    <g transform="translate(410 24)" fill="#E0F2FC">
+      <rect width="180" height="96" rx="10" fill="#101820" stroke="#203747"/>
+      <text x="20" y="40">Midnight</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">#101820</text>
+    </g>
+    <g transform="translate(602 24)" fill="#E0F2FC">
+      <rect width="180" height="96" rx="10" fill="#142431" stroke="#203747"/>
+      <text x="20" y="40">Slate</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">#142431</text>
+    </g>
+    <g transform="translate(794 24)" fill="#E0F2FC">
+      <rect width="180" height="96" rx="10" fill="#203747" stroke="#203747"/>
+      <text x="20" y="40">Storm</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">#203747</text>
+    </g>
+    <g transform="translate(26 132)" fill="#050A0F">
+      <rect width="180" height="96" rx="10" fill="#7B97A9"/>
+      <text x="20" y="40">Mist</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">#7B97A9</text>
+    </g>
+    <g transform="translate(218 132)" fill="#050A0F">
+      <rect width="180" height="96" rx="10" fill="#8FBBD4"/>
+      <text x="20" y="40">Aurora</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">#8FBBD4</text>
+    </g>
+    <g transform="translate(410 132)" fill="#050A0F">
+      <rect width="180" height="96" rx="10" fill="#A4CFE6"/>
+      <text x="20" y="40">Ice</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">#A4CFE6</text>
+    </g>
+    <g transform="translate(602 132)" fill="#050A0F">
+      <rect width="180" height="96" rx="10" fill="#C5D8E5"/>
+      <text x="20" y="40">Snow</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">#C5D8E5</text>
+    </g>
+    <g transform="translate(794 132)" fill="#050A0F">
+      <rect width="180" height="96" rx="10" fill="#E0F2FC"/>
+      <text x="20" y="40">Frost</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">#E0F2FC</text>
+    </g>
+    <g transform="translate(26 240)" fill="#050A0F">
+      <rect width="308" height="96" rx="10" fill="#82B5A5"/>
+      <text x="20" y="40">Pine</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">#82B5A5</text>
+    </g>
+    <g transform="translate(346 240)" fill="#050A0F">
+      <rect width="308" height="96" rx="10" fill="#D47777"/>
+      <text x="20" y="40">Sakura</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">#D47777</text>
+    </g>
+    <g transform="translate(666 240)" fill="#050A0F">
+      <rect width="308" height="96" rx="10" fill="#A69BC4"/>
+      <text x="20" y="40">Lavender</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">#A69BC4</text>
+    </g>
+  </g>
+</svg>
