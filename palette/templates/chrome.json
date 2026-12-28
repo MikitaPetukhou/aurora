@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Aurora Night \u2014 Glass",
+  "version": "2.1.0",
+  "description": "Frosted blue glass, soft ASCII textures and ice-blue icons. Static artwork for the frame, toolbar and new tab.",
+  "theme": {
+    "colors": {
+      "frame": "abyss",
+      "frame_inactive": "inactive",
+      "background_tab": "night",
+      "background_tab_inactive": "inactive",
+      "tab_background_text": "secondary",
+      "tab_background_text_inactive": "mist",
+      "toolbar": "slate",
+      "tab_text": "frost",
+      "toolbar_text": "snow",
+      "toolbar_button_icon": "ice",
+      "bookmark_text": "bright",
+      "omnibox_background": "night",
+      "omnibox_text": "snow",
+      "ntp_background": "list",
+      "ntp_header": "aurora",
+      "ntp_link": "aurora",
+      "ntp_text": "snow"
+    },
+    "properties": {
+      "ntp_logo_alternate": 1,
+      "ntp_background_alignment": "center center",
+      "ntp_background_repeat": "no-repeat"
+    },
+    "images": {
+      "theme_frame": "images/frame.png",
+      "theme_toolbar": "images/toolbar.png",
+      "theme_ntp_background": "images/aurora.png"
+    }
+  }
+}

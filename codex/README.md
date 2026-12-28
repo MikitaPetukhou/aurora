@@ -1,6 +1,6 @@
 # Aurora Night for Codex
 
-Aurora Night uses a softer blue-gray background than the midnight surfaces in [Aurora Night for Telegram](../telegram/). Frost text and ice-blue accents carry over from the [Chrome theme](../chrome/themes/aurora-night-glass/).
+Aurora Night uses a softer blue-gray background than the midnight surfaces in [Aurora Night for Telegram](../telegram/). Snow text and ice-blue accents carry over from the [Chrome theme](../chrome/themes/aurora-night-glass/).
 
 ![Aurora Night with a haiku about the northern lights beside Python code in the editor](../assets/screenshots/aurora-codex-theme.png)
 
@@ -15,12 +15,12 @@ Aurora Night uses a softer blue-gray background than the midnight surfaces in [A
 
 | Setting | Color | Used for |
 | --- | --- | --- |
-| `surface` | `#101820` | Chat background |
-| `ink` | `#C5D8E5` | Primary text |
-| `accent` | `#8FBBD4` | Active controls |
-| `diffAdded` | `#82B5A5` | Additions in code review |
-| `diffRemoved` | `#D47777` | Deletions in code review |
-| `skill` | `#A69BC4` | Skills |
+| `surface` | [Midnight](../palette/) | Chat background |
+| `ink` | [Snow](../palette/) | Primary text |
+| `accent` | [Aurora](../palette/) | Active controls |
+| `diffAdded` | [Pine](../palette/) | Additions in code review |
+| `diffRemoved` | [Sakura](../palette/) | Deletions in code review |
+| `skill` | [Lavender](../palette/) | Skills |
 
 ## Typography
 
@@ -30,7 +30,7 @@ Font sizes are separate [Appearance settings](https://learn.chatgpt.com/docs/ref
 
 ## Customization
 
-- For a deeper background, change **Background** to `#080F16`. Set it back to `#101820` for the softer look. The theme sets **Contrast** to 60.
+- For a deeper background, change **Background** to [Night](../palette/). Set it back to [Midnight](../palette/) for the softer look. The theme sets **Contrast** to 60.
 - Turn off **Translucent sidebar** for a solid panel. The effect can be subtle on dark wallpapers. The theme format has no controls for opacity or blur strength.
 - The theme selects **Nord** for syntax highlighting. A diff inside a chat code block can use different colors from the review pane.
 

@@ -1,0 +1,21 @@
+{
+  "codeThemeId": "nord",
+  "theme": {
+    "accent": "${aurora}",
+    "accentSource": "custom",
+    "contrast": 60,
+    "fonts": {
+      "code": "JetBrainsMono Nerd Font, ui-monospace, Menlo, monospace",
+      "ui": null
+    },
+    "ink": "${snow}",
+    "opaqueWindows": false,
+    "semanticColors": {
+      "diffAdded": "${pine}",
+      "diffRemoved": "${sakura}",
+      "skill": "${lavender}"
+    },
+    "surface": "${midnight}"
+  },
+  "variant": "dark"
+}

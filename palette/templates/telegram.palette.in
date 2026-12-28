@@ -1,0 +1,140 @@
+isDark = 1
+tinted = 1
+name = Aurora Night
+parent = nightAccent
+copyright = MikitaPetukhou
+
+// Surfaces and navigation
+background = ${night}
+listBackground = ${list}
+chatBackground = ${abyss}
+wallpaper = ${abyss}
+grayUI = ${inactive}
+grayBackground = ${slate}
+grayForeground = ${storm}
+grayHighlight = ${slate}
+border = ${border}
+blackTransparent = ${abyss}:0.72
+grayTransparent = ${slate}:0.65
+vibrant = ${aurora}:0.12
+
+// Telegram derives the selected row's text color from accent.
+basicAccent = ${telegramAccent}
+accent = ${telegramAccent}
+accentSelect = ${selected}
+accentIcon = ${ice}
+grayIcon = ${mutedIcon}
+focusAnimationColor = ${aurora}
+premium = ${aurora}
+text = ${snow}
+grayText = ${mist}
+listGrayText = ${mutedList}
+darkGrayText = ${secondary}
+link = ${link}
+redUI = ${sakura}
+greenUI = ${pine}
+badge = ${aurora}
+badgeMuted = ${mist}
+indicatorColor = ${bright}
+selectText = ${selection}
+selectMessage = ${slate}
+
+// Messages
+bubbleBackground_incoming = ${incoming}
+bubbleBackground_outgoing = ${outgoing}
+bubbleBorder_incoming = ${incomingBorder}
+bubbleBorder_outgoing = ${outgoingBorder}
+bubbleBackgroundHighlight_incoming = ${incomingHighlight}
+bubbleBackgroundHighlight_outgoing = ${outgoingHighlight}
+textBubble_incoming = ${snow}
+textBubble_outgoing = ${bright}
+grayTextBubble_incoming = ${mutedList}
+grayTextBubble_outgoing = ${outgoingMuted}
+grayIconBubble_incoming = ${mutedList}
+grayIconBubble_outgoing = ${outgoingMuted}
+accentIconBubble_incoming = ${ice}
+accentIconBubble_outgoing = ${link}
+linkBubble_incoming = ${link}
+linkBubble_outgoing = ${brightLink}
+redBubble_incoming = ${incomingRed}
+redBubble_outgoing = ${outgoingRed}
+greenBubble_incoming = ${pine}
+greenBubble_outgoing = ${outgoingGreen}
+selectTextBubble_incoming = ${incomingSelection}
+selectTextBubble_outgoing = ${outgoingSelection}
+selectMessageBubble = ${selected}
+chatDateActive = ${slate}
+chatDateText = ${secondary}
+
+// Quotes, links and code
+chatReplyTitle = ${ice}
+chatReplyTextEnabled = ${snow}
+chatReplyTextDisabled = ${mutedList}
+chatReplyTitleBubble_incoming = ${ice}
+chatReplyTitleBubble_outgoing = ${brightLink}
+chatReplyTextEnabledBubble_incoming = ${snow}
+chatReplyTextEnabledBubble_outgoing = ${bright}
+chatReplyTextDisabledBubble_incoming = ${mutedList}
+chatReplyTextDisabledBubble_outgoing = ${outgoingMuted}
+webPreviewActivity = ${aurora}
+webPreviewActivityBubble_incoming = ${aurora}
+webPreviewActivityBubble_outgoing = ${link}
+monospacedPre = ${secondary}
+monospacedCode = ${link}
+monospacedPreBubble_incoming = ${secondary}
+monospacedPreBubble_outgoing = ${bright}
+monospacedCodeBubble_incoming = ${link}
+monospacedCodeBubble_outgoing = ${brightLink}
+
+// Attachments and audio
+fileActivityBackground = ${aurora}
+fileActivityForeground = ${night}
+fileActivityBackgroundBubble_incoming = ${aurora}
+fileActivityBackgroundBubble_outgoing = ${ice}
+fileActivityForegroundBubble_incoming = ${night}
+fileActivityForegroundBubble_outgoing = ${slate}
+waveformBackground = ${waveform}
+waveformForeground = ${aurora}
+waveformBackgroundBubble_incoming = ${incomingWave}
+waveformBackgroundBubble_outgoing = ${outgoingWave}
+waveformForegroundBubble_incoming = ${ice}
+waveformForegroundBubble_outgoing = ${brightLink}
+
+// Group names and placeholder avatars
+groupPeerNameRed = ${redName}
+groupPeerNameOrange = ${orangeName}
+groupPeerNameViolet = ${violetName}
+groupPeerNameGreen = ${greenName}
+groupPeerNameCyan = ${cyanName}
+groupPeerNameLightBlue = ${ice}
+groupPeerNameBlue = ${blueName}
+peerAvatarRedTop = ${redTop}
+peerAvatarRedBottom = ${redBottom}
+peerAvatarOrangeTop = ${orangeTop}
+peerAvatarOrangeBottom = ${orangeBottom}
+peerAvatarVioletTop = ${violetTop}
+peerAvatarVioletBottom = ${violetBottom}
+peerAvatarGreenTop = ${greenTop}
+peerAvatarGreenBottom = ${greenBottom}
+peerAvatarCyanTop = ${cyanTop}
+peerAvatarCyanBottom = ${cyanBottom}
+peerAvatarBlueTop = ${blueAvatar}
+peerAvatarBlueBottom = ${selected}
+peerAvatarPinkTop = ${pinkTop}
+peerAvatarPinkBottom = ${pinkBottom}
+
+// Swipe actions
+revealAction_neutral1_background = ${selected}
+revealAction_neutral1_foreground = ${bright}
+revealAction_neutral2_background = ${neutral}
+revealAction_neutral2_foreground = ${bright}
+revealAction_destructive_background = ${destructive}
+revealAction_destructive_foreground = ${frost}
+revealAction_constructive_background = ${constructive}
+revealAction_constructive_foreground = ${frost}
+revealAction_accent_background = ${swipeAccent}
+revealAction_accent_foreground = ${frost}
+revealAction_warning_background = ${warning}
+revealAction_warning_foreground = ${frost}
+revealAction_inactive_background = ${incomingBorder}
+revealAction_inactive_foreground = ${snow}

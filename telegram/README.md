@@ -23,7 +23,7 @@ Telegram saves custom themes to its cloud. Changes to a shared theme also reach 
 
 ## Wallpaper
 
-**Aurora Night** uses a solid midnight background (`#050A0F`). For **Aurora Night Glass**, download [aurora-sakura-glass.png](assets/aurora-sakura-glass.png). Open **Settings → Appearance → Chat Wallpaper**, choose the PNG from disk and apply it with **Blur** off.
+**Aurora Night** uses a solid [Abyss](../palette/) background. For **Aurora Night Glass**, download [aurora-sakura-glass.png](assets/aurora-sakura-glass.png). Open **Settings → Appearance → Chat Wallpaper**, choose the PNG from disk and apply it with **Blur** off.
 
 The portrait is already blurred. The extra space above and below it helps keep the face in view when Telegram crops the image to fill a wide window. The visible area changes with the window size.
 

@@ -29,7 +29,7 @@ Dark themes, wallpapers and developer tools for macOS. Inspired by Japanese mini
 
 [![Aurora Night palette with 13 named colors and hex values](palette/preview.svg)](palette/)
 
-[Color guide](palette/) · [JSON](palette/aurora-night.json)
+[Color guide](palette/) · [JSON](palette/aurora-night.json) · [Build all themes](palette/#build-all-themes)
 
 ## Aurora Sakura wallpapers
 

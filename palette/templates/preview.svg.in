@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+  <title id="title">Aurora Night</title>
+  <desc id="desc">Five dark surfaces, five cool blues for text and accents, and three colors for additions, deletions and special highlights.</desc>
+  <rect width="1000" height="360" rx="20" fill="${night}"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600">
+    <g transform="translate(26 24)" fill="${frost}">
+      <rect width="180" height="96" rx="10" fill="${abyss}" stroke="${storm}"/>
+      <text x="20" y="40">Abyss</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">${abyss}</text>
+    </g>
+    <g transform="translate(218 24)" fill="${frost}">
+      <rect width="180" height="96" rx="10" fill="${night}" stroke="${storm}"/>
+      <text x="20" y="40">Night</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">${night}</text>
+    </g>
+    <g transform="translate(410 24)" fill="${frost}">
+      <rect width="180" height="96" rx="10" fill="${midnight}" stroke="${storm}"/>
+      <text x="20" y="40">Midnight</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">${midnight}</text>
+    </g>
+    <g transform="translate(602 24)" fill="${frost}">
+      <rect width="180" height="96" rx="10" fill="${slate}" stroke="${storm}"/>
+      <text x="20" y="40">Slate</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">${slate}</text>
+    </g>
+    <g transform="translate(794 24)" fill="${frost}">
+      <rect width="180" height="96" rx="10" fill="${storm}" stroke="${storm}"/>
+      <text x="20" y="40">Storm</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">${storm}</text>
+    </g>
+    <g transform="translate(26 132)" fill="${abyss}">
+      <rect width="180" height="96" rx="10" fill="${mist}"/>
+      <text x="20" y="40">Mist</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">${mist}</text>
+    </g>
+    <g transform="translate(218 132)" fill="${abyss}">
+      <rect width="180" height="96" rx="10" fill="${aurora}"/>
+      <text x="20" y="40">Aurora</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">${aurora}</text>
+    </g>
+    <g transform="translate(410 132)" fill="${abyss}">
+      <rect width="180" height="96" rx="10" fill="${ice}"/>
+      <text x="20" y="40">Ice</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">${ice}</text>
+    </g>
+    <g transform="translate(602 132)" fill="${abyss}">
+      <rect width="180" height="96" rx="10" fill="${snow}"/>
+      <text x="20" y="40">Snow</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">${snow}</text>
+    </g>
+    <g transform="translate(794 132)" fill="${abyss}">
+      <rect width="180" height="96" rx="10" fill="${frost}"/>
+      <text x="20" y="40">Frost</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">${frost}</text>
+    </g>
+    <g transform="translate(26 240)" fill="${abyss}">
+      <rect width="308" height="96" rx="10" fill="${pine}"/>
+      <text x="20" y="40">Pine</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">${pine}</text>
+    </g>
+    <g transform="translate(346 240)" fill="${abyss}">
+      <rect width="308" height="96" rx="10" fill="${sakura}"/>
+      <text x="20" y="40">Sakura</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">${sakura}</text>
+    </g>
+    <g transform="translate(666 240)" fill="${abyss}">
+      <rect width="308" height="96" rx="10" fill="${lavender}"/>
+      <text x="20" y="40">Lavender</text>
+      <text x="20" y="70" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400">${lavender}</text>
+    </g>
+  </g>
+</svg>
