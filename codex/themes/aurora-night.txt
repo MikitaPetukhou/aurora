@@ -1,0 +1,1 @@
+codex-theme-v1:{"codeThemeId":"nord","theme":{"accent":"#8fbbd4","accentSource":"custom","contrast":60,"fonts":{"code":"JetBrainsMono Nerd Font, ui-monospace, Menlo, monospace","ui":null},"ink":"#c5d8e5","opaqueWindows":false,"semanticColors":{"diffAdded":"#82b5a5","diffRemoved":"#d47777","skill":"#a69bc4"},"surface":"#101820"},"variant":"dark"}
