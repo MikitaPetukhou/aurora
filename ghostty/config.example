@@ -1,0 +1,23 @@
+theme = Aurora Night
+
+# Typography
+font-family = JetBrainsMono Nerd Font
+font-size = 13
+font-thicken = true
+
+# Background
+background-opacity = 0.78
+background-blur = 15
+
+# Cursor
+cursor-style = block
+cursor-style-blink = true
+
+# Window
+window-padding-x = 16
+window-padding-y = 16
+macos-titlebar-style = transparent
+
+# Behaviour
+macos-option-as-alt = left
+copy-on-select = true

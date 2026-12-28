@@ -1,0 +1,27 @@
+# Aurora Night
+background = ${abyss}
+foreground = ${snow}
+selection-background = ${selected}
+selection-foreground = ${terminalSelectionText}
+cursor-color = ${aurora}
+cursor-text = ${night}
+
+# Normal colors
+palette = 0=${ansiBlack}
+palette = 1=${sakura}
+palette = 2=${pine}
+palette = 3=${ansiYellow}
+palette = 4=${ansiBlue}
+palette = 5=${lavender}
+palette = 6=${ansiCyan}
+palette = 7=${snow}
+
+# Bright colors
+palette = 8=${ansiBrightBlack}
+palette = 9=${ansiBrightRed}
+palette = 10=${ansiBrightGreen}
+palette = 11=${ansiBrightYellow}
+palette = 12=${ansiBrightBlue}
+palette = 13=${ansiBrightMagenta}
+palette = 14=${link}
+palette = 15=${ansiBrightWhite}

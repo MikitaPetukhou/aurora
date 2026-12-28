@@ -7,6 +7,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from xml.etree import ElementTree
 
 
 class ThemeBuild(unittest.TestCase):
@@ -41,11 +42,24 @@ class ThemeBuild(unittest.TestCase):
         self.assertTrue(codex.startswith("codex-theme-v1:"))
         self.assertEqual(json.loads(codex.split(":", 1)[1])["theme"]["accent"], "#abcdef")
         self.assertIn("#abcdef22", (self.root / "chrome/aurora-tab/style.css").read_text())
+        ghostty = (self.root / "ghostty/themes/Aurora Night").read_text()
+        self.assertIn("cursor-color = #ABCDEF", ghostty)
+        fastfetch = json.loads((self.root / "ghostty/fastfetch/config.jsonc").read_text())
+        self.assertEqual(fastfetch["display"]["color"]["keys"], "38;2;171;205;239")
+        self.assertIn("$1", fastfetch["logo"]["source"])
         telegram = (self.root / "telegram/themes/aurora-night/aurora-night.palette").read_text()
         self.assertIn("vibrant = #ABCDEF:0.12", telegram)
         self.assertIn("basicAccent = #84ACD8", telegram)
         for file in ("palette/README.md", "palette/preview.svg"):
             self.assertIn("#ABCDEF", (self.root / file).read_text())
+
+    def test_ghostty_ansi_preview(self):
+        theme = (self.root / "ghostty/themes/Aurora Night").read_text()
+        entries = [line.split("=")[1:] for line in theme.splitlines() if line.startswith("palette =")]
+        self.assertEqual([int(slot) for slot, color in entries], list(range(16)))
+        preview = ElementTree.parse(self.root / "ghostty/preview.svg")
+        swatches = preview.findall(".//{*}rect[@rx='4']")
+        self.assertEqual([rect.get("fill") for rect in swatches], [color for slot, color in entries])
 
     def test_check_does_not_repair_files(self):
         preview = self.root / "palette/preview.svg"

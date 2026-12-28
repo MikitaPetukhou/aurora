@@ -23,6 +23,12 @@ Dark themes, wallpapers and developer tools for macOS. Inspired by Japanese mini
       <a href="#codex-for-macos">Aurora Night · Codex for macOS</a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="assets/screenshots/aurora-ghostty.png"><img src="assets/screenshots/aurora-ghostty.png" alt="Aurora Night in Ghostty with Fastfetch showing Mount Fuji, system stats, weather and the Heijōshin motto" width="100%"></a><br>
+      <a href="#ghostty">Aurora Night · Ghostty &amp; Fastfetch</a>
+    </td>
+  </tr>
 </table>
 
 ## Aurora Night palette
@@ -86,3 +92,15 @@ Aurora Night pairs a blue-gray background with frosted text, ice-blue accents an
 In **Settings → Appearance → Dark theme**, use **Copy theme** to save your current theme somewhere safe. Copy the full line from [aurora-night.txt](codex/themes/aurora-night.txt), choose **Import**, paste the line and click **Import theme**.
 
 [Typography, customization and restore instructions](codex/README.md)
+
+## Ghostty
+
+### [Aurora Night](ghostty/) · Terminal theme
+
+Snow text, an ice-blue block cursor and 16 ANSI colors on a deep blue-black background. The optional [macOS example](ghostty/config.example) adds JetBrainsMono Nerd Font, 78% opacity and background blur.
+
+[Install the theme or migrate an existing config](ghostty/README.md)
+
+### [Fastfetch](ghostty/#fastfetch) · Shell greeting
+
+Mount Fuji appears beside uptime, memory, free disk space, battery status and Aurora’s motto in Japanese and English. Optional weather comes from Open-Meteo.

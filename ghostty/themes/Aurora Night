@@ -1,0 +1,27 @@
+# Aurora Night
+background = #050A0F
+foreground = #C5D8E5
+selection-background = #29465C
+selection-foreground = #E1F2FF
+cursor-color = #8FBBD4
+cursor-text = #080F16
+
+# Normal colors
+palette = 0=#172029
+palette = 1=#D47777
+palette = 2=#82B5A5
+palette = 3=#D4B58A
+palette = 4=#719FBE
+palette = 5=#A69BC4
+palette = 6=#80BBCB
+palette = 7=#C5D8E5
+
+# Bright colors
+palette = 8=#586F80
+palette = 9=#F29696
+palette = 10=#A1D4BD
+palette = 11=#EBD0A8
+palette = 12=#9AC8E6
+palette = 13=#C5B9E6
+palette = 14=#A4DFED
+palette = 15=#EAF5FF

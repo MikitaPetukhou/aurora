@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+  <title>Aurora Night for Ghostty</title>
+  <desc>Terminal preview with a selection, a block cursor and two rows of ANSI colors.</desc>
+  <rect width="800" height="360" rx="18" fill="${abyss}"/>
+  <g font-family="JetBrains Mono, Menlo, monospace" font-size="21" fill="${snow}">
+    <circle cx="32" cy="28" r="7" fill="${sakura}"/>
+    <circle cx="56" cy="28" r="7" fill="${ansiYellow}"/>
+    <circle cx="80" cy="28" r="7" fill="${pine}"/>
+    <text x="400" y="35" text-anchor="middle" font-size="18">Aurora Night · Ghostty</text>
+    <text x="36" y="92"><tspan fill="${pine}">❯</tspan> cat haiku.txt</text>
+    <rect x="36" y="109" width="283" height="29" fill="${selected}"/>
+    <text x="36" y="131" fill="${terminalSelectionText}">Northern lights unfold</text>
+    <text x="36" y="162">over the sleeping forest</text>
+    <text x="36" y="193">snow turns pale green</text>
+    <text x="36" y="232" fill="${pine}">❯</text>
+    <rect x="62" y="212" width="13" height="25" fill="${aurora}"/>
+  </g>
+  <rect x="36" y="262" width="84" height="28" rx="4" fill="${ansiBlack}"/>
+  <rect x="128" y="262" width="84" height="28" rx="4" fill="${sakura}"/>
+  <rect x="220" y="262" width="84" height="28" rx="4" fill="${pine}"/>
+  <rect x="312" y="262" width="84" height="28" rx="4" fill="${ansiYellow}"/>
+  <rect x="404" y="262" width="84" height="28" rx="4" fill="${ansiBlue}"/>
+  <rect x="496" y="262" width="84" height="28" rx="4" fill="${lavender}"/>
+  <rect x="588" y="262" width="84" height="28" rx="4" fill="${ansiCyan}"/>
+  <rect x="680" y="262" width="84" height="28" rx="4" fill="${snow}"/>
+  <rect x="36" y="298" width="84" height="28" rx="4" fill="${ansiBrightBlack}"/>
+  <rect x="128" y="298" width="84" height="28" rx="4" fill="${ansiBrightRed}"/>
+  <rect x="220" y="298" width="84" height="28" rx="4" fill="${ansiBrightGreen}"/>
+  <rect x="312" y="298" width="84" height="28" rx="4" fill="${ansiBrightYellow}"/>
+  <rect x="404" y="298" width="84" height="28" rx="4" fill="${ansiBrightBlue}"/>
+  <rect x="496" y="298" width="84" height="28" rx="4" fill="${ansiBrightMagenta}"/>
+  <rect x="588" y="298" width="84" height="28" rx="4" fill="${link}"/>
+  <rect x="680" y="298" width="84" height="28" rx="4" fill="${ansiBrightWhite}"/>
+</svg>

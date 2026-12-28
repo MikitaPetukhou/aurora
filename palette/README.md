@@ -36,12 +36,15 @@ The first command writes changed files. The second reports missing or outdated f
 | `chrome.json` | [Chrome theme](../chrome/themes/aurora-night-glass/manifest.json) |
 | `tab.css.in` | [Aurora Tab](../chrome/aurora-tab/style.css) |
 | `codex.json.in` | [Codex import string](../codex/themes/aurora-night.txt) |
+| `ghostty.svg.in` | [Ghostty preview](../ghostty/preview.svg) |
+| `fastfetch.jsonc.in` | [Fastfetch for Ghostty](../ghostty/fastfetch/config.jsonc) |
+| `ghostty.in` | [Ghostty theme](../ghostty/themes/Aurora%20Night) |
 | `telegram.palette.in` | [Telegram for macOS](../telegram/themes/aurora-night/aurora-night.palette) |
 | `preview.svg.in` | [Palette preview](preview.svg) |
 | `guide.md.in` | This guide |
 
-Edit the templates for app-specific changes. The Chrome template uses color names that become RGB arrays. Other templates use placeholders such as `${aurora}` to insert hex values. CSS and Telegram opacity values stay in the templates.
+Edit the templates for app-specific changes. The Chrome template uses color names that become RGB arrays. Fastfetch uses semicolon-separated RGB channels for terminal colors. Other templates use placeholders such as `${aurora}` to insert hex values. CSS and Telegram opacity values stay in the templates.
 
 [shades.json](shades.json) defines variants as `[base, red offset, green offset, blue offset]`. For example, Telegram's accent starts with Aurora and subtracts 39, 33 and 23 from its channels. Each channel stays within 0–255. Check contrast after large palette changes.
 
-The generator leaves PNG artwork, screenshots and installed settings untouched. Reload the unpacked Chrome items and reimport the [Codex](../codex/) and [Telegram](../telegram/) files to see changes.
+The generator leaves PNG artwork, screenshots and installed settings untouched. Reinstall the [Ghostty theme](../ghostty/) after rebuilding it. Reload the unpacked Chrome items and reimport the [Codex](../codex/) and [Telegram](../telegram/) files to see changes.
