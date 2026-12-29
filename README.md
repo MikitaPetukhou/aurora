@@ -24,7 +24,11 @@ Dark themes, wallpapers and developer tools for macOS. Inspired by Japanese mini
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
+    <td width="50%" align="center">
+      <a href="assets/screenshots/aurora-vscode-theme.png"><img src="assets/screenshots/aurora-vscode-theme.png" alt="Aurora Night in Visual Studio Code with the Explorer and Python syntax highlighting in generate.py" width="100%"></a><br>
+      <a href="#visual-studio-code">Aurora Night · Visual Studio Code</a>
+    </td>
+    <td width="50%" align="center">
       <a href="assets/screenshots/aurora-ghostty.png"><img src="assets/screenshots/aurora-ghostty.png" alt="Aurora Night in Ghostty with Fastfetch showing Mount Fuji, system stats, weather and the Heijōshin motto" width="100%"></a><br>
       <a href="#ghostty">Aurora Night · Ghostty &amp; Fastfetch</a>
     </td>
@@ -98,6 +102,14 @@ Aurora Night pairs a blue-gray background with frosted text, ice-blue accents an
 In **Settings → Appearance → Dark theme**, use **Copy theme** to save your current theme somewhere safe. Copy the full line from [aurora-night.txt](codex/themes/aurora-night.txt), choose **Import**, paste the line and click **Import theme**.
 
 [Typography, customization and restore instructions](codex/README.md)
+
+## Visual Studio Code
+
+[Aurora Night](vscode/) pairs a blue-black editor with lavender keywords, ice-blue functions and pine-green strings. The integrated terminal shares all 16 ANSI colors with Ghostty.
+
+The extension defaults to [JetBrainsMono Nerd Font](vscode/#typography) across color themes.
+
+[Install the extension](vscode/#install)
 
 ## Ghostty
 

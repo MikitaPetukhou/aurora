@@ -64,6 +64,8 @@ def build():
         key: rgb(colors[name]) for key, name in chrome["theme"]["colors"].items()
     }
     codex = json.loads(render("codex.json.in", lower), object_pairs_hook=unique_keys)
+    vscode = render("vscode.json.in", colors)
+    json.loads(vscode, object_pairs_hook=unique_keys)
     ansi = {key: ";".join(map(str, rgb(value))) for key, value in colors.items()}
     fastfetch = render("fastfetch.jsonc.in", ansi)
     json.loads(fastfetch, object_pairs_hook=unique_keys)
@@ -75,6 +77,7 @@ def build():
         "chrome/themes/aurora-night-glass/manifest.json": json.dumps(chrome, indent=2, ensure_ascii=False),
         "chrome/aurora-tab/style.css": render("tab.css.in", lower),
         "codex/themes/aurora-night.txt": "codex-theme-v1:" + json.dumps(codex, separators=(",", ":")) + "\n",
+        "vscode/themes/aurora-night-color-theme.json": vscode,
         "ghostty/fastfetch/config.jsonc": fastfetch,
         "ghostty/preview.svg": terminal,
         "ghostty/themes/Aurora Night": render("ghostty.in", colors),

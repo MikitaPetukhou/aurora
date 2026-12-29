@@ -6,3 +6,6 @@
 
 # Chrome theme cache
 Cached Theme.pak
+
+# Local VS Code extension packages
+/vscode/*.vsix

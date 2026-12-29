@@ -26,7 +26,9 @@ To restore your previous setup, restore the backed-up config and reload.
 
 ## Match the macOS setup
 
-After installing the theme, copy the sections you want from [config.example](config.example) into your config. The example uses JetBrainsMono Nerd Font at 13 pt with thicker strokes, 16 px padding, a blinking block cursor, a transparent title bar, 78% background opacity and blur. Keep your existing font if JetBrainsMono Nerd Font is unavailable.
+After installing the theme, copy the sections you want from [config.example](config.example) into your config. The example uses JetBrainsMono Nerd Font at 13 pt with thicker strokes, 16 px padding, a blinking block cursor, a transparent title bar, 78% background opacity and blur. You can also keep your existing font.
+
+To install JetBrainsMono Nerd Font on macOS, run `brew install --cask font-jetbrains-mono-nerd-font` and reopen Ghostty. If `ghostty +list-fonts | grep -i jetbrains` still returns no matches, restart your Mac and check again.
 
 The last section also maps left Option to Alt and copies selections to the system clipboard. Skip it to keep your current keyboard and clipboard behavior.
 

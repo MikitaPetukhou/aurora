@@ -96,5 +96,18 @@
   "ansiBrightWhite": ["frost", 10, 3, 3],
   "fujiSnow": ["snow", 13, 16, 16],
   "fujiSky": ["aurora", -40, -32, -23],
-  "fujiLake": ["aurora", -70, -69, -61]
+  "fujiLake": ["aurora", -70, -69, -61],
+  "vscodeCanvas": ["midnight", 6, 7, 8],
+  "vscodeLine": ["midnight", 11, 15, 19],
+  "vscodeText": ["snow", -42, -41, -40],
+  "vscodeBlue": ["aurora", -9, -21, -25],
+  "vscodeGreen": ["pine", 0, -13, -10],
+  "vscodeGold": ["sakura", -26, 43, 7],
+  "vscodeLilac": ["lavender", -6, -6, -12],
+  "vscodeVariable": ["snow", -21, -32, -20],
+  "vscodeKeyword": ["lavender", 24, 6, 28],
+  "vscodeCall": ["aurora", 0, -9, 20],
+  "vscodeParameter": ["sakura", 12, 31, 40],
+  "vscodeString": ["pine", 25, 10, -33],
+  "vscodeNumber": ["sakura", 10, 47, 3]
 }

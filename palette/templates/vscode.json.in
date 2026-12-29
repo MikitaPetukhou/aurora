@@ -1,0 +1,347 @@
+{
+  "name": "Aurora Night",
+  "type": "dark",
+  "colors": {
+    "activityBar.activeBorder": "${aurora}",
+    "activityBar.background": "${midnight}",
+    "activityBar.border": "${storm}",
+    "activityBar.foreground": "${aurora}",
+    "activityBar.inactiveForeground": "${mist}",
+    "activityBarBadge.background": "${aurora}",
+    "activityBarBadge.foreground": "${midnight}",
+    "badge.background": "${aurora}",
+    "badge.foreground": "${midnight}",
+    "button.background": "${aurora}",
+    "button.foreground": "${midnight}",
+    "button.hoverBackground": "${aurora}",
+    "button.secondaryBackground": "${vscodeCanvas}",
+    "button.secondaryHoverBackground": "${storm}",
+    "descriptionForeground": "${mist}",
+    "diffEditor.insertedLineBackground": "${pine}18",
+    "diffEditor.insertedTextBackground": "${pine}32",
+    "diffEditor.removedLineBackground": "${sakura}18",
+    "diffEditor.removedTextBackground": "${sakura}32",
+    "dropdown.background": "${vscodeCanvas}",
+    "dropdown.foreground": "${vscodeText}",
+    "editor.background": "${vscodeCanvas}",
+    "editor.findMatchBackground": "${vscodeGold}38",
+    "editor.findMatchBorder": "${vscodeGold}",
+    "editor.findMatchHighlightBackground": "${ansiYellow}25",
+    "editor.foreground": "${vscodeText}",
+    "editor.inactiveSelectionBackground": "${vscodeLine}",
+    "editor.lineHighlightBackground": "${vscodeLine}",
+    "editor.selectionBackground": "${storm}",
+    "editor.selectionHighlightBackground": "${aurora}22",
+    "editor.wordHighlightBackground": "${aurora}22",
+    "editor.wordHighlightStrongBackground": "${aurora}38",
+    "editorBracketHighlight.foreground1": "${vscodeParameter}",
+    "editorBracketHighlight.foreground2": "${vscodeNumber}",
+    "editorBracketHighlight.foreground3": "${vscodeKeyword}",
+    "editorBracketHighlight.foreground4": "${vscodeParameter}",
+    "editorBracketHighlight.foreground5": "${vscodeNumber}",
+    "editorBracketHighlight.foreground6": "${vscodeKeyword}",
+    "editorBracketMatch.background": "${aurora}18",
+    "editorBracketMatch.border": "${mist}",
+    "editorCursor.foreground": "${aurora}",
+    "editorError.foreground": "${sakura}",
+    "editorGroup.border": "${storm}",
+    "editorGroupHeader.tabsBackground": "${midnight}",
+    "editorGutter.addedBackground": "${pine}",
+    "editorGutter.deletedBackground": "${sakura}",
+    "editorGutter.modifiedBackground": "${aurora}",
+    "editorIndentGuide.activeBackground1": "${mist}",
+    "editorIndentGuide.background1": "${storm}",
+    "editorInfo.foreground": "${aurora}",
+    "editorLineNumber.activeForeground": "${aurora}",
+    "editorLineNumber.foreground": "${mist}",
+    "editorWarning.foreground": "${ansiYellow}",
+    "editorWhitespace.foreground": "${storm}",
+    "editorWidget.background": "${vscodeCanvas}",
+    "editorWidget.border": "${storm}",
+    "errorForeground": "${sakura}",
+    "focusBorder": "${aurora}",
+    "foreground": "${vscodeText}",
+    "gitDecoration.addedResourceForeground": "${pine}",
+    "gitDecoration.deletedResourceForeground": "${sakura}",
+    "gitDecoration.ignoredResourceForeground": "${mist}",
+    "gitDecoration.modifiedResourceForeground": "${aurora}",
+    "gitDecoration.untrackedResourceForeground": "${pine}",
+    "input.background": "${vscodeCanvas}",
+    "input.border": "${storm}",
+    "input.foreground": "${vscodeText}",
+    "input.placeholderForeground": "${mist}",
+    "list.activeSelectionBackground": "${storm}",
+    "list.activeSelectionForeground": "${snow}",
+    "list.highlightForeground": "${aurora}",
+    "list.hoverBackground": "${slate}",
+    "list.inactiveSelectionBackground": "${storm}",
+    "menu.background": "${vscodeCanvas}",
+    "menu.foreground": "${vscodeText}",
+    "menu.selectionBackground": "${storm}",
+    "menu.selectionForeground": "${snow}",
+    "panel.background": "${vscodeCanvas}",
+    "panel.border": "${storm}",
+    "panelTitle.activeBorder": "${aurora}",
+    "progressBar.background": "${aurora}",
+    "quickInput.background": "${vscodeCanvas}",
+    "quickInputList.focusBackground": "${storm}",
+    "quickInputList.focusForeground": "${snow}",
+    "sideBar.background": "${midnight}",
+    "sideBar.border": "${storm}",
+    "sideBar.foreground": "${vscodeText}",
+    "sideBarSectionHeader.background": "${midnight}",
+    "statusBar.background": "${midnight}",
+    "statusBar.border": "${storm}",
+    "statusBar.debuggingBackground": "${storm}",
+    "statusBar.foreground": "${vscodeText}",
+    "statusBar.noFolderBackground": "${midnight}",
+    "tab.activeBackground": "${vscodeCanvas}",
+    "tab.activeBorderTop": "${aurora}",
+    "tab.activeForeground": "${vscodeText}",
+    "tab.border": "${storm}",
+    "tab.inactiveBackground": "${midnight}",
+    "tab.inactiveForeground": "${mist}",
+    "terminal.ansiBlack": "${ansiBlack}",
+    "terminal.ansiBlue": "${ansiBlue}",
+    "terminal.ansiBrightBlack": "${ansiBrightBlack}",
+    "terminal.ansiBrightBlue": "${ansiBrightBlue}",
+    "terminal.ansiBrightCyan": "${link}",
+    "terminal.ansiBrightGreen": "${ansiBrightGreen}",
+    "terminal.ansiBrightMagenta": "${ansiBrightMagenta}",
+    "terminal.ansiBrightRed": "${ansiBrightRed}",
+    "terminal.ansiBrightWhite": "${ansiBrightWhite}",
+    "terminal.ansiBrightYellow": "${ansiBrightYellow}",
+    "terminal.ansiCyan": "${ansiCyan}",
+    "terminal.ansiGreen": "${pine}",
+    "terminal.ansiMagenta": "${lavender}",
+    "terminal.ansiRed": "${sakura}",
+    "terminal.ansiWhite": "${snow}",
+    "terminal.ansiYellow": "${ansiYellow}",
+    "terminal.background": "${vscodeCanvas}",
+    "terminal.foreground": "${vscodeText}",
+    "terminal.selectionBackground": "${storm}",
+    "terminalCursor.background": "${midnight}",
+    "terminalCursor.foreground": "${aurora}",
+    "textLink.activeForeground": "${snow}",
+    "textLink.foreground": "${aurora}",
+    "titleBar.activeBackground": "${midnight}",
+    "titleBar.activeForeground": "${vscodeText}",
+    "titleBar.border": "${storm}",
+    "titleBar.inactiveBackground": "${midnight}",
+    "toolbar.hoverBackground": "${slate}"
+  },
+  "semanticHighlighting": true,
+  "semanticTokenColors": {
+    "keyword": "${vscodeKeyword}",
+    "operator": "${pine}",
+    "string": "${vscodeString}",
+    "number": "${vscodeNumber}",
+    "regexp": "${vscodeNumber}",
+    "function": "${vscodeCall}",
+    "method": "${vscodeCall}",
+    "class": "${vscodeGold}",
+    "type": "${vscodeGold}",
+    "enum": "${vscodeGold}",
+    "interface": "${vscodeGold}",
+    "struct": "${vscodeGold}",
+    "typeParameter": "${vscodeGold}",
+    "variable": "${vscodeVariable}",
+    "property": "${vscodeBlue}",
+    "parameter": {
+      "foreground": "${vscodeParameter}",
+      "italic": true
+    },
+    "decorator": "${lavender}",
+    "modifier": "${vscodeKeyword}",
+    "enumMember": "${vscodeNumber}",
+    "variable.readonly": "${vscodeNumber}",
+    "function.declaration": {
+      "foreground": "${vscodeCall}",
+      "italic": true
+    },
+    "method.declaration": {
+      "foreground": "${vscodeCall}",
+      "italic": true
+    },
+    "selfParameter": {
+      "foreground": "${vscodeParameter}",
+      "italic": true
+    },
+    "clsParameter": {
+      "foreground": "${vscodeParameter}",
+      "italic": true
+    }
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "${mist}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage.type",
+        "storage.modifier",
+        "keyword.operator.logical",
+        "keyword.operator.word"
+      ],
+      "settings": {
+        "foreground": "${vscodeKeyword}"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator"
+      ],
+      "settings": {
+        "foreground": "${pine}"
+      }
+    },
+    {
+      "scope": [
+        "punctuation.separator",
+        "punctuation.accessor"
+      ],
+      "settings": {
+        "foreground": "${mist}"
+      }
+    },
+    {
+      "scope": [
+        "string",
+        "markup.inline.raw"
+      ],
+      "settings": {
+        "foreground": "${vscodeString}"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language",
+        "constant.character.escape",
+        "string.regexp"
+      ],
+      "settings": {
+        "foreground": "${vscodeNumber}"
+      }
+    },
+    {
+      "scope": [
+        "support.function",
+        "variable.function",
+        "meta.function-call.generic.python"
+      ],
+      "settings": {
+        "foreground": "${vscodeCall}"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function"
+      ],
+      "settings": {
+        "foreground": "${vscodeCall}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "entity.other.inherited-class",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "${vscodeGold}"
+      }
+    },
+    {
+      "scope": [
+        "variable",
+        "source.python"
+      ],
+      "settings": {
+        "foreground": "${vscodeVariable}"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.property",
+        "meta.attribute.python",
+        "entity.other.attribute-name",
+        "support.type.property-name"
+      ],
+      "settings": {
+        "foreground": "${vscodeBlue}"
+      }
+    },
+    {
+      "scope": [
+        "variable.parameter",
+        "variable.parameter.function-call.python",
+        "meta.indexed-name.python"
+      ],
+      "settings": {
+        "foreground": "${vscodeParameter}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "variable.language.special.self.python",
+        "variable.language.special.cls.python",
+        "variable.parameter.function.language.special.self.python",
+        "variable.parameter.function.language.special.cls.python"
+      ],
+      "settings": {
+        "foreground": "${vscodeParameter}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.tag",
+        "meta.decorator",
+        "entity.name.function.decorator"
+      ],
+      "settings": {
+        "foreground": "${lavender}"
+      }
+    },
+    {
+      "scope": [
+        "invalid",
+        "markup.deleted"
+      ],
+      "settings": {
+        "foreground": "${sakura}"
+      }
+    },
+    {
+      "scope": [
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "${vscodeGreen}"
+      }
+    },
+    {
+      "scope": [
+        "markup.heading",
+        "entity.name.section"
+      ],
+      "settings": {
+        "foreground": "${aurora}",
+        "fontStyle": "bold"
+      }
+    }
+  ]
+}
