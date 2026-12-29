@@ -1,10 +1,8 @@
-# <img src="assets/brand/aurora.svg" width="40" alt=""> Aurora
+# ![Aurora — Dark themes for macOS](assets/brand/social-preview-sakura-mist.jpg)
 
 One dark palette for your Mac, terminal, editor and browser. Pick the apps you use or [customize all the themes](palette/#build-all-themes) from a single JSON file.
 
-**[Download individual themes](https://github.com/MikitaPetukhou/aurora/releases/latest)** · [Source ZIP](https://github.com/MikitaPetukhou/aurora/archive/refs/heads/main.zip) · [Installation guides](#quick-start) · [MIT license](LICENSE)
-
-![macOS desktop with Ghostty showing Mount Fuji in Fastfetch, VS Code, Aurora folder icons and the Sakura wallpaper](assets/screenshots/aurora-desktop.png)
+**[Download individual themes](https://github.com/MikitaPetukhou/aurora/releases/latest)** · [Source ZIP](https://github.com/MikitaPetukhou/aurora/archive/refs/heads/main.zip) · [Gallery](#gallery) · [MIT license](LICENSE)
 
 ## Quick start
 
@@ -21,6 +19,8 @@ Each component works independently. Extract the ZIP and open its top-level folde
 | [Wallpapers](#aurora-sakura-wallpapers) | Choose a PNG and set it as your desktop background. |
 
 ## Gallery
+
+![macOS desktop with Ghostty showing Mount Fuji in Fastfetch, VS Code, Aurora folder icons and the Sakura wallpaper](assets/screenshots/aurora-desktop.png)
 
 <table>
   <tr>
