@@ -1,6 +1,26 @@
-# aurora
+# <img src="assets/brand/aurora.svg" width="40" alt=""> Aurora
 
-Dark themes, wallpapers and developer tools for macOS. Inspired by Japanese minimalism, frosted glass and the northern lights.
+One dark palette for your Mac, terminal, editor and browser. Pick the apps you use or [customize all the themes](palette/#build-all-themes) from a single JSON file.
+
+**[Download individual themes](https://github.com/MikitaPetukhou/aurora/releases/latest)** · [Source ZIP](https://github.com/MikitaPetukhou/aurora/archive/refs/heads/main.zip) · [Installation guides](#quick-start) · [MIT license](LICENSE)
+
+![macOS desktop with Ghostty showing Mount Fuji in Fastfetch, VS Code, Aurora folder icons and the Sakura wallpaper](assets/screenshots/aurora-desktop.png)
+
+## Quick start
+
+Each component works independently. Extract the ZIP and open its top-level folder, or install the VSIX directly in VS Code.
+
+| Component | First step |
+| --- | --- |
+| [Ghostty & Fastfetch](ghostty/#install) | Copy the theme and set `theme = Aurora Night`. |
+| [VS Code](vscode/#install) | Install the VSIX, then select **Aurora Night**. |
+| [Codex](codex/#installation) | Import [the theme string](codex/themes/aurora-night.txt) in Appearance. |
+| [Telegram for macOS](telegram/#installation) | Import [the palette](telegram/themes/aurora-night/aurora-night.palette) into a new theme. |
+| [Chrome](#installation) | Load the theme, new tab extension or both in developer mode. |
+| [macOS](macos/#install) | Preview the changes with `./macos/install.sh --dry-run`. |
+| [Wallpapers](#aurora-sakura-wallpapers) | Choose a PNG and set it as your desktop background. |
+
+## Gallery
 
 <table>
   <tr>
@@ -107,7 +127,7 @@ In **Settings → Appearance → Dark theme**, use **Copy theme** to save your c
 
 [Aurora Night](vscode/) pairs a blue-black editor with lavender keywords, ice-blue functions and pine-green strings. The integrated terminal shares all 16 ANSI colors with Ghostty.
 
-The extension defaults to [JetBrainsMono Nerd Font](vscode/#typography) across color themes.
+The theme keeps your font settings. [JetBrainsMono Nerd Font](vscode/#typography) is optional.
 
 [Install the extension](vscode/#install)
 
@@ -122,3 +142,7 @@ Snow text, an ice-blue block cursor and 16 ANSI colors on a deep blue-black back
 ### [Fastfetch](ghostty/#fastfetch) · Shell greeting
 
 Mount Fuji appears beside uptime, memory, free disk space, battery status and Aurora’s motto in Japanese and English. Optional weather comes from Open-Meteo.
+
+## Artwork
+
+The project author generated the original Sakura portrait with AI. The ASCII wallpapers and frosted backgrounds are based on that portrait.

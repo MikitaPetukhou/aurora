@@ -15,6 +15,8 @@ Use Terminal from the repository root with Xcode Command Line Tools installed. R
 
 The first command previews the changes. The second saves a backup and applies them. Sign out and back in to refresh the appearance. The four global preference keys are implementation details of macOS and may behave differently across releases. Preview and isolated tests were run on macOS 27.0.1.
 
+If Aurora reports an existing backup, the preset is already installed. Keep the backup for restoration. Skip installation unless you intend to restore and reapply the preset.
+
 ## Use the assets
 
 For an existing six-icon installation, run `./macos/install.sh --add-icons` to add Desktop, Movies, Applications and Public. This preserves the saved preferences and adds the four new files to the restore list. The icons are optional and can also be used directly from [folders](folders/).

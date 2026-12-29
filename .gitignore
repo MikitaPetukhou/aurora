@@ -1,5 +1,6 @@
 # macOS
 .DS_Store
+Icon?
 
 # Local project plan
 /docs/plan.md
@@ -9,3 +10,7 @@ Cached Theme.pak
 
 # Local VS Code extension packages
 /vscode/*.vsix
+
+# Local release builds and Python caches
+/dist/
+__pycache__/

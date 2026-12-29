@@ -113,11 +113,7 @@ class ThemeBuild(unittest.TestCase):
             package = json.loads(archive.read("extension/package.json"))
             for key, field in (("Id", "name"), ("Publisher", "publisher"), ("Version", "version")):
                 self.assertEqual(identity.get(key), package[field])
-            defaults = package["contributes"]["configurationDefaults"]
-            self.assertEqual(set(defaults), {"editor.fontFamily"})
-            fonts = defaults["editor.fontFamily"].split(", ")
-            self.assertEqual(fonts[:2], ["'JetBrainsMono Nerd Font'", "'JetBrains Mono'"])
-            self.assertEqual(fonts[-1], "monospace")
+            self.assertNotIn("configurationDefaults", package["contributes"])
             entry, = package["contributes"]["themes"]
             theme = Path(entry["path"])
             data = archive.read("extension/" + theme.as_posix())

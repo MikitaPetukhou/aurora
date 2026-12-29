@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Aurora, Mount Fuji and the moon">
+  <rect width="128" height="128" rx="29" fill="#080F16"/>
+  <circle cx="92" cy="33" r="12" fill="#A4CFE6"/>
+  <path fill="#8FBBD4" d="M10 95Q37 74 51 42H71Q84 73 118 95Z"/>
+  <path fill="#E0F2FC" d="M51 42H71L84 66 70 58 64 72 56 57 39 65Z"/>
+  <path stroke="#82B5A5" stroke-width="4" stroke-linecap="round" d="M37 104H85"/>
+</svg>
